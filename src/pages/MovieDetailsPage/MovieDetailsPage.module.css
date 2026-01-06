@@ -1,0 +1,33 @@
+.movieSection{
+    display: flex;
+    gap: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid black;
+}
+
+.content{
+   font-size: 18px;
+}
+
+.genresList{
+    padding-left: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.genresList li {
+    list-style: none;
+}
+
+.additional{
+    border-bottom: 1px solid black;
+}
+
+.btnGoback{
+    border: 1px solid black;
+    border-radius:5px;
+    padding: 8px 20px;
+margin-bottom: 20px;
+font-size: 18px;
+display: inline-block;
+}

@@ -1,0 +1,15 @@
+.form{
+    display: flex;
+    gap: 10px;
+   }
+
+.input{
+    padding: 10px;
+    border-radius: 4px;
+    outline: none;
+    border: 1px solid black;
+}
+
+.btn{
+    background-color: rgb(184, 180, 180);
+}

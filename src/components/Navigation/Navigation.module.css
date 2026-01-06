@@ -1,0 +1,14 @@
+.container{
+    display: flex;
+    gap: 20px;
+    width: 1200px;
+  margin: 30px auto;
+}
+
+.base{
+    color: black;
+}
+
+.active{
+    color: orange;
+}
